@@ -15,11 +15,11 @@
   "source": {
     "kind": "github",
     "repo": "Soushi888/holochain-agent-skills",
-    "commit": "e2d6fe2911bf0691f6faaec3db760752c8ba2dc9",
+    "commit": "9fe0f806d684b38677642ea42f320bfa1f5263e1",
     "path": "skills/holochain",
-    "url": "https://github.com/Soushi888/holochain-agent-skills/tree/e2d6fe2911bf0691f6faaec3db760752c8ba2dc9/skills/holochain"
+    "url": "https://github.com/Soushi888/holochain-agent-skills/tree/9fe0f806d684b38677642ea42f320bfa1f5263e1/skills/holochain"
   },
-  "size_chars": 18102,
+  "size_chars": 27623,
   "runs_programs": false,
   "listed_by": "flowsta",
   "listed_at": "2026-08-27",
